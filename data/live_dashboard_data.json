@@ -1,26 +1,26 @@
 {
-  "timestamp": "2026-12-24 15:16:15",
-  "usd_rate": 53.92,
-  "cbe_usd_buy": 53.85,
-  "cbe_usd_sell": 53.99,
+  "timestamp": "2026-12-24 15:31:24",
+  "usd_rate": 53.91,
+  "cbe_usd_buy": 53.84,
+  "cbe_usd_sell": 53.98,
   "archive": [
     {
       "date": "2026-12-24",
       "segment": "الأسهم والسندات والأذون (الإجمالي)",
       "usd_rate": 53.92,
-      "egypt_buy_egp": 74326696100.0,
-      "egypt_sell_egp": 52682808110.0,
-      "egypt_net_egp": 21643887990.0,
-      "arab_buy_egp": 1291026174.0,
-      "arab_sell_egp": 33372700489.0,
-      "arab_net_egp": -32081674314.0,
-      "foreign_buy_egp": 18801044207.0,
-      "foreign_sell_egp": 8615849603.0,
-      "foreign_net_egp": 10185194604.0,
-      "total_buy_egp": 94418766481.0,
-      "total_sell_egp": 94671358202.0,
-      "total_net_egp": -252591720.0,
-      "total_net_usd": -4684564.5400594175
+      "egypt_buy_egp": 79781135167.0,
+      "egypt_sell_egp": 58554363487.0,
+      "egypt_net_egp": 21226771680.0,
+      "arab_buy_egp": 1895989101.0,
+      "arab_sell_egp": 33563912289.0,
+      "arab_net_egp": -31667923188.0,
+      "foreign_buy_egp": 18809945229.0,
+      "foreign_sell_egp": 8629076145.0,
+      "foreign_net_egp": 10180869084.0,
+      "total_buy_egp": 100487069497.0,
+      "total_sell_egp": 100747351921.0,
+      "total_net_egp": -260282424.0,
+      "total_net_usd": -4827196.2908011675
     },
     {
       "date": "2026-12-23",
@@ -1109,48 +1109,48 @@
       "name": "دولار أمريكي",
       "code": "USD",
       "usd_price": 1.0,
-      "egp_price": 53.92,
-      "buy": 53.85,
-      "sell": 53.99,
-      "rate_egp": 53.92,
+      "egp_price": 53.91,
+      "buy": 53.84,
+      "sell": 53.98,
+      "rate_egp": 53.91,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "يورو أوروبي",
       "code": "EUR",
-      "usd_price": 1.0681,
-      "egp_price": 57.59,
-      "buy": 57.51,
-      "sell": 57.67,
-      "rate_egp": 57.59,
+      "usd_price": 1.0692,
+      "egp_price": 57.64,
+      "buy": 57.56,
+      "sell": 57.72,
+      "rate_egp": 57.64,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "جنيه إسترليني",
       "code": "GBP",
-      "usd_price": 1.2756,
-      "egp_price": 68.78,
-      "buy": 68.68,
-      "sell": 68.88,
-      "rate_egp": 68.78,
+      "usd_price": 1.2782,
+      "egp_price": 68.91,
+      "buy": 68.81,
+      "sell": 69.01,
+      "rate_egp": 68.91,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "ريال سعودي",
       "code": "SAR",
-      "usd_price": 0.2665,
+      "usd_price": 0.2666,
       "egp_price": 14.37,
       "buy": 14.35,
       "sell": 14.39,
       "rate_egp": 14.37,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
@@ -1162,7 +1162,7 @@
       "sell": 14.7,
       "rate_egp": 14.68,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
@@ -1171,94 +1171,94 @@
       "usd_price": 0.2743,
       "egp_price": 14.79,
       "buy": 14.74,
-      "sell": 14.84,
+      "sell": 14.85,
       "rate_egp": 14.79,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "دينار كويتي",
       "code": "KWD",
-      "usd_price": 3.2246,
-      "egp_price": 173.87,
-      "buy": 173.62,
-      "sell": 174.12,
-      "rate_egp": 173.87,
+      "usd_price": 3.225,
+      "egp_price": 173.86,
+      "buy": 173.61,
+      "sell": 174.11,
+      "rate_egp": 173.86,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "دينار بحريني",
       "code": "BHD",
-      "usd_price": 2.6521,
+      "usd_price": 2.6526,
       "egp_price": 143.0,
-      "buy": 142.8,
-      "sell": 143.21,
+      "buy": 142.75,
+      "sell": 143.24,
       "rate_egp": 143.0,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "ين ياباني (100)",
       "code": "JPY",
-      "usd_price": 0.6183,
-      "egp_price": 33.34,
-      "buy": 33.29,
-      "sell": 33.38,
-      "rate_egp": 33.34,
+      "usd_price": 0.6175,
+      "egp_price": 33.29,
+      "buy": 33.24,
+      "sell": 33.34,
+      "rate_egp": 33.29,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "دينار أردني",
       "code": "JOD",
-      "usd_price": 1.4104,
+      "usd_price": 1.4107,
       "egp_price": 76.05,
       "buy": 75.84,
       "sell": 76.25,
       "rate_egp": 76.05,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "ريال عماني",
       "code": "OMR",
-      "usd_price": 2.5972,
-      "egp_price": 140.04,
-      "buy": 139.85,
-      "sell": 140.24,
-      "rate_egp": 140.04,
+      "usd_price": 2.5975,
+      "egp_price": 140.03,
+      "buy": 139.81,
+      "sell": 140.26,
+      "rate_egp": 140.03,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "فرنك سويسري",
       "code": "CHF",
-      "usd_price": 1.1541,
-      "egp_price": 62.23,
-      "buy": 62.14,
-      "sell": 62.33,
-      "rate_egp": 62.23,
+      "usd_price": 1.1564,
+      "egp_price": 62.34,
+      "buy": 62.25,
+      "sell": 62.43,
+      "rate_egp": 62.34,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "كرونة سويدية",
       "code": "SEK",
-      "usd_price": 0.0951,
+      "usd_price": 0.0952,
       "egp_price": 5.13,
       "buy": 5.12,
       "sell": 5.14,
       "rate_egp": 5.13,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
@@ -1270,305 +1270,312 @@
       "sell": 5.43,
       "rate_egp": 5.42,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "كرونة دانماركية",
       "code": "DKK",
-      "usd_price": 0.1428,
-      "egp_price": 7.7,
-      "buy": 7.69,
-      "sell": 7.71,
-      "rate_egp": 7.7,
+      "usd_price": 0.143,
+      "egp_price": 7.71,
+      "buy": 7.7,
+      "sell": 7.72,
+      "rate_egp": 7.71,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "يوان صيني",
       "code": "CNY",
-      "usd_price": 0.1491,
-      "egp_price": 8.04,
-      "buy": 8.03,
-      "sell": 8.05,
-      "rate_egp": 8.04,
+      "usd_price": 0.1497,
+      "egp_price": 8.07,
+      "buy": 8.06,
+      "sell": 8.08,
+      "rate_egp": 8.07,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "دولار كندي",
       "code": "CAD",
-      "usd_price": 0.6957,
-      "egp_price": 37.51,
-      "buy": 37.46,
-      "sell": 37.56,
-      "rate_egp": 37.51,
+      "usd_price": 0.6963,
+      "egp_price": 37.54,
+      "buy": 37.49,
+      "sell": 37.59,
+      "rate_egp": 37.54,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رئيسية",
       "name": "دولار أسترالي",
       "code": "AUD",
-      "usd_price": 0.6491,
-      "egp_price": 35.0,
-      "buy": 34.95,
-      "sell": 35.05,
-      "rate_egp": 35.0,
+      "usd_price": 0.6515,
+      "egp_price": 35.12,
+      "buy": 35.07,
+      "sell": 35.18,
+      "rate_egp": 35.12,
       "change": "+0.00%",
-      "updated_at": "15:16:15"
+      "updated_at": "15:31:24"
     },
     {
       "category": "ذهب ومعادن",
       "name": "ذهب عيار 21",
       "code": "GOLD21",
-      "usd_price": 103.92,
-      "egp_price": 5603.37,
-      "buy": 5547.34,
-      "sell": 5603.37,
-      "rate_egp": 5603.37,
-      "change": "0.145%",
-      "updated_at": "15:16:15"
+      "usd_price": 103.87,
+      "egp_price": 5599.83,
+      "buy": 5543.83,
+      "sell": 5599.83,
+      "rate_egp": 5599.83,
+      "change": "0.081%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "ذهب ومعادن",
       "name": "ذهب عيار 24",
       "code": "GOLD24",
-      "usd_price": 119.02,
-      "egp_price": 6417.51,
-      "buy": 6353.33,
-      "sell": 6417.51,
-      "rate_egp": 6417.51,
-      "change": "0.934%",
-      "updated_at": "15:16:15"
+      "usd_price": 118.94,
+      "egp_price": 6411.85,
+      "buy": 6347.73,
+      "sell": 6411.85,
+      "rate_egp": 6411.85,
+      "change": "1.021%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "ذهب ومعادن",
       "name": "جنيه الذهب",
       "code": "GOLDC",
-      "usd_price": 833.75,
-      "egp_price": 44956.0,
-      "buy": 44506.44,
-      "sell": 44956.0,
-      "rate_egp": 44956.0,
-      "change": "0.245%",
-      "updated_at": "15:16:15"
+      "usd_price": 833.43,
+      "egp_price": 44930.0,
+      "buy": 44480.7,
+      "sell": 44930.0,
+      "rate_egp": 44930.0,
+      "change": "0.187%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "ذهب ومعادن",
       "name": "أونصة الذهب (Gold Ounce)",
       "code": "GOLD_OUNCE",
-      "usd_price": 3640.18,
-      "egp_price": 196278.51,
-      "buy": 3640.18,
-      "sell": 3640.18,
-      "rate_egp": 196278.51,
-      "change": "+0.41%",
-      "updated_at": "15:16:15"
+      "usd_price": 3637.8,
+      "egp_price": 196113.8,
+      "buy": 3637.8,
+      "sell": 3637.8,
+      "rate_egp": 196113.8,
+      "change": "+0.35%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "ذهب ومعادن",
       "name": "أونصة الفضة (Silver Ounce)",
       "code": "SILVER",
-      "usd_price": 42.36,
-      "egp_price": 2284.05,
-      "buy": 42.36,
-      "sell": 42.36,
-      "rate_egp": 2284.05,
-      "change": "+0.65%",
-      "updated_at": "15:16:15"
+      "usd_price": 42.37,
+      "egp_price": 2284.17,
+      "buy": 42.37,
+      "sell": 42.37,
+      "rate_egp": 2284.17,
+      "change": "+0.67%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "طاقة وبترول",
       "name": "نفط برنت (خام)",
       "code": "BRENT",
-      "usd_price": 90.17,
-      "egp_price": 4861.97,
-      "buy": 90.17,
-      "sell": 90.17,
-      "rate_egp": 4861.97,
-      "change": "-0.15%",
-      "updated_at": "15:16:15"
+      "usd_price": 90.13,
+      "egp_price": 4858.91,
+      "buy": 90.13,
+      "sell": 90.13,
+      "rate_egp": 4858.91,
+      "change": "-0.20%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "طاقة وبترول",
       "name": "خام غرب تكساس (WTI)",
       "code": "WTI",
-      "usd_price": 80.83,
-      "egp_price": 4358.35,
-      "buy": 80.83,
-      "sell": 80.83,
-      "rate_egp": 4358.35,
-      "change": "-0.42%",
-      "updated_at": "15:16:15"
+      "usd_price": 80.6,
+      "egp_price": 4345.15,
+      "buy": 80.6,
+      "sell": 80.6,
+      "rate_egp": 4345.15,
+      "change": "-0.70%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رقمية",
       "name": "بتكوين",
       "code": "BTC",
-      "usd_price": 48261.4,
-      "egp_price": 2602254.69,
-      "buy": 48261.4,
-      "sell": 48261.4,
-      "rate_egp": 2602254.69,
-      "change": "+2.54%",
-      "updated_at": "15:16:15"
+      "usd_price": 48382.11,
+      "egp_price": 2608279.55,
+      "buy": 48382.11,
+      "sell": 48382.11,
+      "rate_egp": 2608279.55,
+      "change": "+2.80%",
+      "updated_at": "15:31:24"
     },
     {
       "category": "عملات رقمية",
       "name": "إيثريوم",
       "code": "ETH",
-      "usd_price": 1562.55,
-      "egp_price": 84252.7,
-      "buy": 1562.55,
-      "sell": 1562.55,
-      "rate_egp": 84252.7,
-      "change": "+2.38%",
-      "updated_at": "15:16:15"
+      "usd_price": 1565.28,
+      "egp_price": 84384.24,
+      "buy": 1565.28,
+      "sell": 1565.28,
+      "rate_egp": 84384.24,
+      "change": "+2.56%",
+      "updated_at": "15:31:24"
     }
   ],
   "banks": [
-    {
-      "bank": "المصري الخليجي (EG Bank)",
-      "buy": 53.97,
-      "sell": 54.07,
-      "avg": 54.02,
-      "updated_at": "14:15"
-    },
     {
       "bank": "أبوظبي الإسلامي (ADIB)",
       "buy": 53.95,
       "sell": 54.05,
       "avg": 54.0,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
-      "bank": "البركة (Al Baraka)",
+      "bank": "الأهلي الكويتي (ABK)",
       "buy": 53.95,
       "sell": 54.05,
       "avg": 54.0,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "المصرف المتحد (UB)",
       "buy": 53.95,
       "sell": 54.05,
       "avg": 54.0,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "بنك نكست (NXT)",
       "buy": 53.94,
       "sell": 54.04,
       "avg": 53.99,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "بنك الإسكندرية (ALEXBANK)",
       "buy": 53.9,
       "sell": 54.0,
       "avg": 53.95,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "اتش اس بي سي (HSBC)",
       "buy": 53.9,
       "sell": 54.0,
       "avg": 53.95,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "العربي الأفريقي (AAIB)",
       "buy": 53.9,
       "sell": 54.0,
       "avg": 53.95,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "قطر الوطني (QNB Alahli)",
       "buy": 53.9,
       "sell": 54.0,
       "avg": 53.95,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "بنك مصر (BM)",
       "buy": 53.88,
       "sell": 53.98,
       "avg": 53.93,
-      "updated_at": "14:15"
-    },
-    {
-      "bank": "التنمية الصناعية (IDB)",
-      "buy": 53.88,
-      "sell": 53.98,
-      "avg": 53.93,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "بنك الشركة المصرفية (SAIB)",
       "buy": 53.87,
       "sell": 53.97,
       "avg": 53.92,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "أبوظبي اﻷول (FABMISR)",
       "buy": 53.87,
       "sell": 53.97,
       "avg": 53.92,
-      "updated_at": "14:15"
-    },
-    {
-      "bank": "البنك المركزي المصري (CBE)",
-      "buy": 53.85,
-      "sell": 53.99,
-      "avg": 53.92,
-      "updated_at": "الرسمي"
-    },
-    {
-      "bank": "التجاري الدولي (CIB)",
-      "buy": 53.85,
-      "sell": 53.95,
-      "avg": 53.9,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "بنك فيصل (Faisal)",
       "buy": 53.85,
       "sell": 53.95,
       "avg": 53.9,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
+    },
+    {
+      "bank": "البنك المركزي المصري (CBE)",
+      "buy": 53.84,
+      "sell": 53.98,
+      "avg": 53.91,
+      "updated_at": "الرسمي"
     },
     {
       "bank": "الأهلي المصري (NBE)",
       "buy": 53.83,
       "sell": 53.93,
       "avg": 53.88,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
+    },
+    {
+      "bank": "البركة (Al Baraka)",
+      "buy": 53.83,
+      "sell": 53.93,
+      "avg": 53.88,
+      "updated_at": "14:30"
     },
     {
       "bank": "المصرف العربي (AIB)",
       "buy": 53.83,
       "sell": 53.93,
       "avg": 53.88,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
+    },
+    {
+      "bank": "التجاري الدولي (CIB)",
+      "buy": 53.83,
+      "sell": 53.93,
+      "avg": 53.88,
+      "updated_at": "14:30"
+    },
+    {
+      "bank": "المصري الخليجي (EG Bank)",
+      "buy": 53.83,
+      "sell": 53.93,
+      "avg": 53.88,
+      "updated_at": "14:30"
     },
     {
       "bank": "كريدي أجريكول (CA)",
       "buy": 53.8,
       "sell": 53.9,
       "avg": 53.85,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "التعمير والإسكان (HDB)",
       "buy": 53.8,
       "sell": 53.9,
       "avg": 53.85,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
+    },
+    {
+      "bank": "التنمية الصناعية (IDB)",
+      "buy": 53.8,
+      "sell": 53.9,
+      "avg": 53.85,
+      "updated_at": "14:30"
     },
     {
       "bank": "قناة السويس (SCB)",
@@ -1578,29 +1585,22 @@
       "updated_at": "16:00"
     },
     {
-      "bank": "الأهلي الكويتي (ABK)",
-      "buy": 53.75,
-      "sell": 53.85,
-      "avg": 53.8,
-      "updated_at": "14:15"
-    },
-    {
       "bank": "الكويت الوطني (NBK)",
       "buy": 53.75,
       "sell": 53.85,
       "avg": 53.8,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "أبوظبي التجاري (ADCB)",
       "buy": 53.74,
       "sell": 53.84,
       "avg": 53.79,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     }
   ],
   "latest_egx": {
-    "timestamp": "2026-12-24 15:15:49",
+    "timestamp": "2026-12-24 15:30:59",
     "sb": "1",
     "segment_name": "الأسهم والسندات والأذون (الإجمالي)",
     "usd_rate": 53.92,
@@ -1609,96 +1609,96 @@
         {
           "type": "مصريين",
           "order": 1,
-          "buy_egp": 77169567152.0,
-          "sell_egp": 55338165820.0,
-          "net_egp": 21831401332.0,
-          "buy_usd": 1431186334.421365,
-          "sell_usd": 1026301294.8813056,
-          "net_usd": 404885039.5400593
+          "buy_egp": 82862137235.0,
+          "sell_egp": 61448060509.0,
+          "net_egp": 21414076726.0,
+          "buy_usd": 1536760705.3968842,
+          "sell_usd": 1139615365.522997,
+          "net_usd": 397145339.87388724
         },
         {
           "type": "عرب",
           "order": 2,
-          "buy_egp": 1379785270.0,
-          "sell_egp": 33487917281.0,
-          "net_egp": -32108132011.0,
-          "buy_usd": 25589489.428783383,
-          "sell_usd": 621066715.1520771,
-          "net_usd": -595477225.7232938
+          "buy_egp": 1998052388.0,
+          "sell_egp": 33684182547.0,
+          "net_egp": -31686130158.0,
+          "buy_usd": 37055867.72997033,
+          "sell_usd": 624706649.6105341,
+          "net_usd": -587650781.8620178
         },
         {
           "type": "أجانب",
           "order": 3,
-          "buy_egp": 18905450577.0,
-          "sell_egp": 8628719898.0,
-          "net_egp": 10276730679.0,
-          "buy_usd": 350620374.2025222,
-          "sell_usd": 160028188.01928782,
-          "net_usd": 190592186.18323442
+          "buy_egp": 18914370422.0,
+          "sell_egp": 8642316990.0,
+          "net_egp": 10272053432.0,
+          "buy_usd": 350785801.5949555,
+          "sell_usd": 160280359.60682493,
+          "net_usd": 190505441.98813057
         }
       ],
       "individuals": [
         {
           "type": "مصريين",
           "order": 1,
-          "buy_egp": 2842871052.0,
-          "sell_egp": 2655357710.0,
-          "net_egp": 187513342.0,
-          "buy_usd": 52723869.65875371,
-          "sell_usd": 49246248.33086053,
-          "net_usd": 3477621.327893175
+          "buy_egp": 3081002069.0,
+          "sell_egp": 2893697022.0,
+          "net_egp": 187305047.0,
+          "buy_usd": 57140246.08679525,
+          "sell_usd": 53666487.796735905,
+          "net_usd": 3473758.290059347
         },
         {
           "type": "عرب",
           "order": 2,
-          "buy_egp": 88759096.0,
-          "sell_egp": 115216792.0,
-          "net_egp": -26457697.0,
-          "buy_usd": 1646125.6676557863,
-          "sell_usd": 2136809.940652819,
-          "net_usd": -490684.2915430267
+          "buy_egp": 102063287.0,
+          "sell_egp": 120270258.0,
+          "net_egp": -18206971.0,
+          "buy_usd": 1892865.114985163,
+          "sell_usd": 2230531.491097923,
+          "net_usd": -337666.37611275964
         },
         {
           "type": "أجانب",
           "order": 3,
-          "buy_egp": 104406370.0,
-          "sell_egp": 12870295.0,
-          "net_egp": 91536075.0,
-          "buy_usd": 1936319.9183976261,
-          "sell_usd": 238692.4146884273,
-          "net_usd": 1697627.5037091987
+          "buy_egp": 104425193.0,
+          "sell_egp": 13240845.0,
+          "net_egp": 91184348.0,
+          "buy_usd": 1936669.0096439167,
+          "sell_usd": 245564.6327893175,
+          "net_usd": 1691104.3768545995
         }
       ],
       "institutions": [
         {
           "type": "مصريين",
           "order": 1,
-          "buy_egp": 74326696100.0,
-          "sell_egp": 52682808110.0,
-          "net_egp": 21643887990.0,
-          "buy_usd": 1378462464.7626112,
-          "sell_usd": 977055046.5504451,
-          "net_usd": 401407418.21216613
+          "buy_egp": 79781135167.0,
+          "sell_egp": 58554363487.0,
+          "net_egp": 21226771680.0,
+          "buy_usd": 1479620459.328635,
+          "sell_usd": 1085948877.7262611,
+          "net_usd": 393671581.6023739
         },
         {
           "type": "عرب",
           "order": 2,
-          "buy_egp": 1291026174.0,
-          "sell_egp": 33372700489.0,
-          "net_egp": -32081674314.0,
-          "buy_usd": 23943363.761127595,
-          "sell_usd": 618929905.2114244,
-          "net_usd": -594986541.4317508
+          "buy_egp": 1895989101.0,
+          "sell_egp": 33563912289.0,
+          "net_egp": -31667923188.0,
+          "buy_usd": 35163002.61498516,
+          "sell_usd": 622476118.1194361,
+          "net_usd": -587313115.504451
         },
         {
           "type": "أجانب",
           "order": 3,
-          "buy_egp": 18801044207.0,
-          "sell_egp": 8615849603.0,
-          "net_egp": 10185194604.0,
-          "buy_usd": 348684054.2841246,
-          "sell_usd": 159789495.60459942,
-          "net_usd": 188894558.67952523
+          "buy_egp": 18809945229.0,
+          "sell_egp": 8629076145.0,
+          "net_egp": 10180869084.0,
+          "buy_usd": 348849132.58531153,
+          "sell_usd": 160034794.9740356,
+          "net_usd": 188814337.61127597
         }
       ]
     }
