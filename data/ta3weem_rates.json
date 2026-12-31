@@ -1,504 +1,504 @@
 {
-  "cached_at": 1798719367.2605724,
-  "ta3weem_scraped_at": 1798719367.2605724,
-  "updated_at": "2026-12-31 12:16:10",
+  "cached_at": 1798720251.5768747,
+  "ta3weem_scraped_at": 1798720251.5768747,
+  "updated_at": "2026-12-31 12:30:54",
   "banks_fresh": true,
-  "banks_scraped_at_str": "15:16",
+  "banks_scraped_at_str": "15:30",
   "source": "البنك المركزي المصري (CBE) + منصات الطاقة والكريبتو العالمية",
   "source_url": "https://www.cbe.org.eg/ar",
   "cbe_official": {
     "source": "البنك المركزي المصري (CBE)",
     "source_url": "https://www.cbe.org.eg/ar",
-    "usd_buy": 53.41,
-    "usd_sell": 53.55,
-    "usd_rate": 53.48,
+    "usd_buy": 53.25,
+    "usd_sell": 53.38,
+    "usd_rate": 53.31,
     "currencies": {
       "USD": {
         "name": "دولار أمريكي",
         "code": "USD",
-        "buy": 53.41,
-        "sell": 53.55,
-        "avg": 53.48
+        "buy": 53.25,
+        "sell": 53.38,
+        "avg": 53.31
       },
       "EUR": {
         "name": "يورو أوروبي",
         "code": "EUR",
-        "buy": 56.65,
-        "sell": 56.8,
-        "avg": 56.73
+        "buy": 56.36,
+        "sell": 56.52,
+        "avg": 56.44
       },
       "GBP": {
         "name": "جنيه إسترليني",
         "code": "GBP",
-        "buy": 67.87,
-        "sell": 68.06,
-        "avg": 67.97
+        "buy": 67.66,
+        "sell": 67.88,
+        "avg": 67.77
       },
       "SAR": {
         "name": "ريال سعودي",
         "code": "SAR",
-        "buy": 14.23,
-        "sell": 14.27,
-        "avg": 14.25
+        "buy": 14.18,
+        "sell": 14.22,
+        "avg": 14.2
       },
       "AED": {
         "name": "درهم إماراتي",
         "code": "AED",
-        "buy": 14.54,
-        "sell": 14.58,
-        "avg": 14.56
+        "buy": 14.5,
+        "sell": 14.53,
+        "avg": 14.52
       },
       "QAR": {
         "name": "ريال قطري",
         "code": "QAR",
-        "buy": 14.65,
-        "sell": 14.69,
-        "avg": 14.67
+        "buy": 14.56,
+        "sell": 14.68,
+        "avg": 14.62
       },
       "KWD": {
         "name": "دينار كويتي",
         "code": "KWD",
-        "buy": 172.07,
-        "sell": 172.58,
-        "avg": 172.32
+        "buy": 171.48,
+        "sell": 171.98,
+        "avg": 171.73
       },
       "BHD": {
         "name": "دينار بحريني",
         "code": "BHD",
-        "buy": 141.64,
-        "sell": 142.04,
-        "avg": 141.84
+        "buy": 141.14,
+        "sell": 141.64,
+        "avg": 141.39
       },
       "JPY": {
         "name": "ين ياباني (100)",
         "code": "JPY",
-        "buy": 32.87,
-        "sell": 32.96,
-        "avg": 32.91
+        "buy": 32.76,
+        "sell": 32.85,
+        "avg": 32.8
       },
       "JOD": {
         "name": "دينار أردني",
         "code": "JOD",
-        "buy": 75.23,
-        "sell": 75.64,
-        "avg": 75.44
+        "buy": 74.99,
+        "sell": 75.4,
+        "avg": 75.19
       },
       "OMR": {
         "name": "ريال عماني",
         "code": "OMR",
-        "buy": 138.72,
-        "sell": 139.1,
-        "avg": 138.91
+        "buy": 138.24,
+        "sell": 138.7,
+        "avg": 138.47
       },
       "CHF": {
         "name": "فرنك سويسري",
         "code": "CHF",
-        "buy": 61.47,
-        "sell": 61.65,
-        "avg": 61.56
+        "buy": 61.12,
+        "sell": 61.3,
+        "avg": 61.21
       },
       "SEK": {
         "name": "كرونة سويدية",
         "code": "SEK",
-        "buy": 5.05,
-        "sell": 5.06,
-        "avg": 5.05
+        "buy": 5.03,
+        "sell": 5.05,
+        "avg": 5.04
       },
       "NOK": {
         "name": "كرونة نرويجية",
         "code": "NOK",
         "buy": 5.34,
-        "sell": 5.36,
-        "avg": 5.35
+        "sell": 5.35,
+        "avg": 5.34
       },
       "DKK": {
         "name": "كرونة دانماركية",
         "code": "DKK",
-        "buy": 7.58,
-        "sell": 7.6,
-        "avg": 7.59
+        "buy": 7.54,
+        "sell": 7.56,
+        "avg": 7.55
       },
       "CNY": {
         "name": "يوان صيني",
         "code": "CNY",
-        "buy": 8.02,
-        "sell": 8.04,
-        "avg": 8.03
+        "buy": 7.99,
+        "sell": 8.01,
+        "avg": 8.0
       },
       "CAD": {
         "name": "دولار كندي",
         "code": "CAD",
-        "buy": 36.99,
-        "sell": 37.09,
-        "avg": 37.04
+        "buy": 36.91,
+        "sell": 37.01,
+        "avg": 36.96
       },
       "AUD": {
         "name": "دولار أسترالي",
         "code": "AUD",
-        "buy": 34.6,
-        "sell": 34.7,
-        "avg": 34.65
+        "buy": 34.55,
+        "sell": 34.65,
+        "avg": 34.6
       }
     }
   },
-  "usd_rate": 53.48,
-  "cbe_usd_buy": 53.41,
-  "cbe_usd_sell": 53.55,
+  "usd_rate": 53.31,
+  "cbe_usd_buy": 53.25,
+  "cbe_usd_sell": 53.38,
   "highest_buy": 53.7,
-  "lowest_sell": 53.36,
-  "avg_rate": 53.47,
+  "lowest_sell": 53.33,
+  "avg_rate": 53.4,
   "currencies": [
     {
       "code": "USD",
       "name": "دولار أمريكي (USD)",
       "name_ar": "دولار أمريكي",
       "flag": "🇺🇸",
-      "rate": 53.48,
-      "rate_formatted": "53.48",
-      "buy": 53.41,
-      "sell": 53.55,
-      "cbe_buy": 53.41,
-      "cbe_sell": 53.55,
+      "rate": 53.31,
+      "rate_formatted": "53.31",
+      "buy": 53.25,
+      "sell": 53.38,
+      "cbe_buy": 53.25,
+      "cbe_sell": 53.38,
       "best_buy": 53.7,
-      "best_sell": 53.36,
-      "avg": 53.47,
+      "best_sell": 53.33,
+      "avg": 53.4,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:52"
     },
     {
       "code": "EUR",
       "name": "يورو أوروبي (EUR)",
       "name_ar": "يورو أوروبي",
       "flag": "🇪🇺",
-      "rate": 56.73,
-      "rate_formatted": "56.73",
-      "buy": 56.65,
-      "sell": 56.8,
-      "cbe_buy": 56.65,
-      "cbe_sell": 56.8,
+      "rate": 56.44,
+      "rate_formatted": "56.44",
+      "buy": 56.36,
+      "sell": 56.52,
+      "cbe_buy": 56.36,
+      "cbe_sell": 56.52,
       "best_buy": 56.68,
-      "best_sell": 56.61,
-      "avg": 56.58,
+      "best_sell": 56.58,
+      "avg": 56.5,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:52"
     },
     {
       "code": "GBP",
       "name": "جنيه إسترليني (GBP)",
       "name_ar": "جنيه إسترليني",
       "flag": "🇬🇧",
-      "rate": 67.97,
-      "rate_formatted": "67.97",
-      "buy": 67.87,
-      "sell": 68.06,
-      "cbe_buy": 67.87,
-      "cbe_sell": 68.06,
+      "rate": 67.77,
+      "rate_formatted": "67.77",
+      "buy": 67.66,
+      "sell": 67.88,
+      "cbe_buy": 67.66,
+      "cbe_sell": 67.88,
       "best_buy": 68.0,
-      "best_sell": 67.93,
-      "avg": 67.88,
+      "best_sell": 67.89,
+      "avg": 67.79,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:52"
     },
     {
       "code": "SAR",
       "name": "ريال سعودي (SAR)",
       "name_ar": "ريال سعودي",
       "flag": "🇸🇦",
-      "rate": 14.25,
-      "rate_formatted": "14.25",
-      "buy": 14.23,
-      "sell": 14.27,
-      "cbe_buy": 14.23,
-      "cbe_sell": 14.27,
+      "rate": 14.2,
+      "rate_formatted": "14.20",
+      "buy": 14.18,
+      "sell": 14.22,
+      "cbe_buy": 14.18,
+      "cbe_sell": 14.22,
       "best_buy": 14.3,
       "best_sell": 14.21,
-      "avg": 14.2,
+      "avg": 14.18,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:52"
     },
     {
       "code": "AED",
       "name": "درهم إماراتي (AED)",
       "name_ar": "درهم إماراتي",
       "flag": "🇦🇪",
-      "rate": 14.56,
-      "rate_formatted": "14.56",
-      "buy": 14.54,
-      "sell": 14.58,
-      "cbe_buy": 14.54,
-      "cbe_sell": 14.58,
+      "rate": 14.52,
+      "rate_formatted": "14.52",
+      "buy": 14.5,
+      "sell": 14.53,
+      "cbe_buy": 14.5,
+      "cbe_sell": 14.53,
       "best_buy": 14.61,
       "best_sell": 14.52,
-      "avg": 14.53,
+      "avg": 14.51,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:07"
+      "fetched_at": "2026-12-31 12:30:52"
     },
     {
       "code": "QAR",
       "name": "ريال قطري (QAR)",
       "name_ar": "ريال قطري",
       "flag": "🇶🇦",
-      "rate": 14.67,
-      "rate_formatted": "14.67",
-      "buy": 14.65,
-      "sell": 14.69,
-      "cbe_buy": 14.65,
-      "cbe_sell": 14.69,
+      "rate": 14.62,
+      "rate_formatted": "14.62",
+      "buy": 14.56,
+      "sell": 14.68,
+      "cbe_buy": 14.56,
+      "cbe_sell": 14.68,
       "best_buy": 14.56,
-      "best_sell": 14.65,
-      "avg": 14.34,
+      "best_sell": 14.64,
+      "avg": 14.32,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:52"
     },
     {
       "code": "KWD",
       "name": "دينار كويتي (KWD)",
       "name_ar": "دينار كويتي",
       "flag": "🇰🇼",
-      "rate": 172.32,
-      "rate_formatted": "172.32",
-      "buy": 172.07,
-      "sell": 172.58,
-      "cbe_buy": 172.07,
-      "cbe_sell": 172.58,
+      "rate": 171.73,
+      "rate_formatted": "171.73",
+      "buy": 171.48,
+      "sell": 171.98,
+      "cbe_buy": 171.48,
+      "cbe_sell": 171.98,
       "best_buy": 172.92,
-      "best_sell": 170.97,
-      "avg": 170.64,
+      "best_sell": 170.49,
+      "avg": 170.38,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "BHD",
       "name": "دينار بحريني (BHD)",
       "name_ar": "دينار بحريني",
       "flag": "🇧🇭",
-      "rate": 141.84,
-      "rate_formatted": "141.84",
-      "buy": 141.64,
-      "sell": 142.04,
-      "cbe_buy": 141.64,
-      "cbe_sell": 142.04,
+      "rate": 141.39,
+      "rate_formatted": "141.39",
+      "buy": 141.14,
+      "sell": 141.64,
+      "cbe_buy": 141.14,
+      "cbe_sell": 141.64,
       "best_buy": 140.71,
-      "best_sell": 141.69,
-      "avg": 140.78,
+      "best_sell": 141.5,
+      "avg": 140.54,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:52"
     },
     {
       "code": "JPY",
       "name": "ين ياباني (JPY)",
       "name_ar": "ين ياباني (100)",
       "flag": "🇯🇵",
-      "rate": 32.91,
-      "rate_formatted": "32.91",
-      "buy": 32.87,
-      "sell": 32.96,
-      "cbe_buy": 32.87,
-      "cbe_sell": 32.96,
+      "rate": 32.8,
+      "rate_formatted": "32.80",
+      "buy": 32.76,
+      "sell": 32.85,
+      "cbe_buy": 32.76,
+      "cbe_sell": 32.85,
       "best_buy": 32.91,
-      "best_sell": 32.89,
-      "avg": 32.92,
+      "best_sell": 32.87,
+      "avg": 32.87,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "JOD",
       "name": "دينار أردني (JOD)",
       "name_ar": "دينار أردني",
       "flag": "🇯🇴",
-      "rate": 75.44,
-      "rate_formatted": "75.44",
-      "buy": 75.23,
-      "sell": 75.64,
-      "cbe_buy": 75.23,
-      "cbe_sell": 75.64,
-      "best_buy": 75.07,
+      "rate": 75.19,
+      "rate_formatted": "75.19",
+      "buy": 74.99,
+      "sell": 75.4,
+      "cbe_buy": 74.99,
+      "cbe_sell": 75.4,
+      "best_buy": 74.94,
       "best_sell": 75.24,
-      "avg": 75.2,
+      "avg": 75.07,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "OMR",
       "name": "ريال عماني (OMR)",
       "name_ar": "ريال عماني",
       "flag": "🇴🇲",
-      "rate": 138.91,
-      "rate_formatted": "138.91",
-      "buy": 138.72,
-      "sell": 139.1,
-      "cbe_buy": 138.72,
-      "cbe_sell": 139.1,
-      "best_buy": 137.97,
-      "best_sell": 138.75,
-      "avg": 138.2,
+      "rate": 138.47,
+      "rate_formatted": "138.47",
+      "buy": 138.24,
+      "sell": 138.7,
+      "cbe_buy": 138.24,
+      "cbe_sell": 138.7,
+      "best_buy": 137.8,
+      "best_sell": 138.57,
+      "avg": 137.96,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:09"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "CHF",
       "name": "فرنك سويسري (CHF)",
       "name_ar": "فرنك سويسري",
       "flag": "🇨🇭",
-      "rate": 61.56,
-      "rate_formatted": "61.56",
-      "buy": 61.47,
-      "sell": 61.65,
-      "cbe_buy": 61.47,
-      "cbe_sell": 61.65,
+      "rate": 61.21,
+      "rate_formatted": "61.21",
+      "buy": 61.12,
+      "sell": 61.3,
+      "cbe_buy": 61.12,
+      "cbe_sell": 61.3,
       "best_buy": 61.53,
       "best_sell": 61.44,
-      "avg": 61.39,
+      "avg": 61.32,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:08"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "SEK",
       "name": "كرونة سويدية (SEK)",
       "name_ar": "كرونة سويدية",
       "flag": "🇸🇪",
-      "rate": 5.05,
-      "rate_formatted": "5.05",
-      "buy": 5.05,
-      "sell": 5.06,
-      "cbe_buy": 5.05,
-      "cbe_sell": 5.06,
+      "rate": 5.04,
+      "rate_formatted": "5.04",
+      "buy": 5.03,
+      "sell": 5.05,
+      "cbe_buy": 5.03,
+      "cbe_sell": 5.05,
       "best_buy": 5.03,
       "best_sell": 5.04,
-      "avg": 5.03,
+      "avg": 5.02,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:09"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "NOK",
       "name": "كرونة نرويجية (NOK)",
       "name_ar": "كرونة نرويجية",
       "flag": "🇳🇴",
-      "rate": 5.35,
-      "rate_formatted": "5.35",
+      "rate": 5.34,
+      "rate_formatted": "5.34",
       "buy": 5.34,
-      "sell": 5.36,
+      "sell": 5.35,
       "cbe_buy": 5.34,
-      "cbe_sell": 5.36,
+      "cbe_sell": 5.35,
       "best_buy": 5.33,
-      "best_sell": 5.36,
-      "avg": 5.33,
+      "best_sell": 5.35,
+      "avg": 5.32,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:09"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "DKK",
       "name": "كرونة دانماركية (DKK)",
       "name_ar": "كرونة دانماركية",
       "flag": "🇩🇰",
-      "rate": 7.59,
-      "rate_formatted": "7.59",
-      "buy": 7.58,
-      "sell": 7.6,
-      "cbe_buy": 7.58,
-      "cbe_sell": 7.6,
+      "rate": 7.55,
+      "rate_formatted": "7.55",
+      "buy": 7.54,
+      "sell": 7.56,
+      "cbe_buy": 7.54,
+      "cbe_sell": 7.56,
       "best_buy": 7.53,
-      "best_sell": 7.58,
-      "avg": 7.55,
+      "best_sell": 7.57,
+      "avg": 7.54,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:09"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "CNY",
       "name": "يوان صيني (CNY)",
       "name_ar": "يوان صيني",
       "flag": "🇨🇳",
-      "rate": 8.03,
-      "rate_formatted": "8.03",
-      "buy": 8.02,
-      "sell": 8.04,
-      "cbe_buy": 8.02,
-      "cbe_sell": 8.04,
+      "rate": 8.0,
+      "rate_formatted": "8.00",
+      "buy": 7.99,
+      "sell": 8.01,
+      "cbe_buy": 7.99,
+      "cbe_sell": 8.01,
       "best_buy": 8.0,
       "best_sell": 8.01,
       "avg": 8.0,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:09"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "CAD",
       "name": "دولار كندي (CAD)",
       "name_ar": "دولار كندي",
       "flag": "🇨🇦",
-      "rate": 37.04,
-      "rate_formatted": "37.04",
-      "buy": 36.99,
-      "sell": 37.09,
-      "cbe_buy": 36.99,
-      "cbe_sell": 37.09,
+      "rate": 36.96,
+      "rate_formatted": "36.96",
+      "buy": 36.91,
+      "sell": 37.01,
+      "cbe_buy": 36.91,
+      "cbe_sell": 37.01,
       "best_buy": 37.01,
       "best_sell": 37.02,
-      "avg": 36.99,
+      "avg": 36.96,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:09"
+      "fetched_at": "2026-12-31 12:30:53"
     },
     {
       "code": "AUD",
       "name": "دولار أسترالي (AUD)",
       "name_ar": "دولار أسترالي",
       "flag": "🇦🇺",
-      "rate": 34.65,
-      "rate_formatted": "34.65",
-      "buy": 34.6,
-      "sell": 34.7,
-      "cbe_buy": 34.6,
-      "cbe_sell": 34.7,
+      "rate": 34.6,
+      "rate_formatted": "34.60",
+      "buy": 34.55,
+      "sell": 34.65,
+      "cbe_buy": 34.55,
+      "cbe_sell": 34.65,
       "best_buy": 34.74,
-      "best_sell": 34.71,
-      "avg": 34.62,
+      "best_sell": 34.66,
+      "avg": 34.59,
       "source": "البنك المركزي المصري (CBE) عبر Ta3weem",
       "change": "+0.00%",
-      "fetched_at": "2026-12-31 12:16:09"
+      "fetched_at": "2026-12-31 12:30:53"
     }
   ],
   "gold": [
     {
       "name": "ذهب عيار 21",
-      "rate": 5522.57,
-      "rate_formatted": "5,522.57",
-      "change": "0.059%"
+      "rate": 5520.39,
+      "rate_formatted": "5,520.39",
+      "change": "0.020%"
     },
     {
       "name": "ذهب عيار 24",
-      "rate": 6353.73,
-      "rate_formatted": "6,353.73",
-      "change": "0.848%"
+      "rate": 6354.95,
+      "rate_formatted": "6,354.95",
+      "change": "0.829%"
     },
     {
       "name": "جنيه الذهب",
-      "rate": 44279.0,
-      "rate_formatted": "44,279.00",
-      "change": "0.199%"
+      "rate": 44289.0,
+      "rate_formatted": "44,289.00",
+      "change": "0.222%"
     }
   ],
   "banks": [
     {
       "bank": "البنك المركزي المصري (CBE)",
-      "buy": 53.41,
-      "sell": 53.55,
-      "avg": 53.48,
+      "buy": 53.25,
+      "sell": 53.38,
+      "avg": 53.31,
       "updated_at": "الرسمي"
     },
     {
@@ -513,14 +513,14 @@
       "buy": 53.32,
       "sell": 53.42,
       "avg": 53.37,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "أبوظبي التجاري (ADCB)",
       "buy": 53.35,
       "sell": 53.45,
       "avg": 53.4,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "أبوظبي الإسلامي (ADIB)",
@@ -531,17 +531,17 @@
     },
     {
       "bank": "الأهلي الكويتي (ABK)",
-      "buy": 53.5,
-      "sell": 53.6,
-      "avg": 53.55,
-      "updated_at": "14:15"
+      "buy": 53.27,
+      "sell": 53.37,
+      "avg": 53.32,
+      "updated_at": "14:30"
     },
     {
       "bank": "البركة (Al Baraka)",
       "buy": 53.83,
       "sell": 53.93,
       "avg": 53.88,
-      "updated_at": "14:15"
+      "updated_at": "14:30"
     },
     {
       "bank": "المصرف العربي (AIB)",
@@ -562,105 +562,105 @@
       "buy": 53.7,
       "sell": 53.8,
       "avg": 53.75,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "بنك مصر (BM)",
-      "buy": 53.36,
-      "sell": 53.46,
-      "avg": 53.41,
-      "updated_at": "14:13"
+      "buy": 53.29,
+      "sell": 53.39,
+      "avg": 53.34,
+      "updated_at": "14:28"
     },
     {
       "bank": "بنك الإسكندرية (ALEXBANK)",
-      "buy": 53.45,
-      "sell": 53.55,
-      "avg": 53.5,
-      "updated_at": "14:13"
+      "buy": 53.25,
+      "sell": 53.35,
+      "avg": 53.3,
+      "updated_at": "14:28"
     },
     {
       "bank": "المصري الخليجي (EG Bank)",
       "buy": 53.75,
       "sell": 53.85,
       "avg": 53.8,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "بنك فيصل (Faisal)",
       "buy": 53.85,
       "sell": 53.95,
       "avg": 53.9,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "التعمير والإسكان (HDB)",
       "buy": 53.8,
       "sell": 53.9,
       "avg": 53.85,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "التنمية الصناعية (IDB)",
       "buy": 53.83,
       "sell": 53.93,
       "avg": 53.88,
-      "updated_at": "14:13"
+      "updated_at": "14:25"
     },
     {
       "bank": "الكويت الوطني (NBK)",
       "buy": 53.45,
       "sell": 53.55,
       "avg": 53.5,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "بنك الشركة المصرفية (SAIB)",
       "buy": 53.26,
       "sell": 53.36,
       "avg": 53.31,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "قناة السويس (SCB)",
       "buy": 53.77,
       "sell": 53.87,
       "avg": 53.82,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "المصرف المتحد (UB)",
       "buy": 53.75,
       "sell": 53.85,
       "avg": 53.8,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "اتش اس بي سي (HSBC)",
       "buy": 53.75,
       "sell": 53.85,
       "avg": 53.8,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "العربي الأفريقي (AAIB)",
       "buy": 53.83,
       "sell": 53.93,
       "avg": 53.88,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     },
     {
       "bank": "أبوظبي اﻷول (FABMISR)",
-      "buy": 53.38,
-      "sell": 53.48,
-      "avg": 53.43,
-      "updated_at": "14:13"
+      "buy": 53.23,
+      "sell": 53.33,
+      "avg": 53.28,
+      "updated_at": "14:28"
     },
     {
       "bank": "قطر الوطني (QNB Alahli)",
       "buy": 53.42,
       "sell": 53.52,
       "avg": 53.47,
-      "updated_at": "14:13"
+      "updated_at": "14:28"
     }
   ],
   "crypto": [
@@ -668,23 +668,23 @@
       "name": "بتكوين",
       "code": "BTC",
       "icon": "🪙",
-      "usd_price": 51008.73,
-      "usd_price_formatted": "$51,008.73",
-      "change_24h": "+2.02%",
+      "usd_price": 50921.27,
+      "usd_price_formatted": "$50,921.27",
+      "change_24h": "+1.85%",
       "is_positive": true,
-      "egp_price": 2727946.88,
-      "egp_price_formatted": "2,727,947 ج.م"
+      "egp_price": 2714612.9,
+      "egp_price_formatted": "2,714,613 ج.م"
     },
     {
       "name": "إيثريوم",
       "code": "ETH",
       "icon": "🔷",
-      "usd_price": 1638.36,
-      "usd_price_formatted": "$1,638.36",
-      "change_24h": "+2.59%",
+      "usd_price": 1635.94,
+      "usd_price_formatted": "$1,635.94",
+      "change_24h": "+2.44%",
       "is_positive": true,
-      "egp_price": 87619.49,
-      "egp_price_formatted": "87,619 ج.م"
+      "egp_price": 87211.96,
+      "egp_price_formatted": "87,212 ج.م"
     }
   ],
   "commodities": [
@@ -693,28 +693,28 @@
       "code": "BRENT",
       "icon": "🛢️",
       "unit": "$/برميل",
-      "usd_price": 88.92,
-      "usd_price_formatted": "$88.92",
-      "change_24h": "+4.07%",
+      "usd_price": 88.97,
+      "usd_price_formatted": "$88.97",
+      "change_24h": "+4.13%",
       "is_positive": true,
-      "egp_price": 4755.44,
-      "egp_price_formatted": "4,755 ج.م"
+      "egp_price": 4742.99,
+      "egp_price_formatted": "4,743 ج.م"
     },
     {
       "name": "خام غرب تكساس (WTI)",
       "code": "WTI",
       "icon": "⚡",
       "unit": "$/برميل",
-      "usd_price": 80.55,
-      "usd_price_formatted": "$80.55",
-      "change_24h": "+4.04%",
+      "usd_price": 80.67,
+      "usd_price_formatted": "$80.67",
+      "change_24h": "+4.19%",
       "is_positive": true,
-      "egp_price": 4307.81,
-      "egp_price_formatted": "4,308 ج.م"
+      "egp_price": 4300.52,
+      "egp_price_formatted": "4,301 ج.م"
     }
   ],
-  "gold_ounce": 3554.14,
-  "gold_ounce_change": "+0.82%",
-  "silver": 41.84,
-  "silver_change": "+3.42%"
+  "gold_ounce": 3556.2,
+  "gold_ounce_change": "+0.87%",
+  "silver": 41.93,
+  "silver_change": "+3.63%"
 }
